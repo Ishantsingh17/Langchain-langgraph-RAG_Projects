@@ -1,0 +1,1 @@
+This is a sample document for SmartInsight. Project status is green. No blockers reported in the last meeting.

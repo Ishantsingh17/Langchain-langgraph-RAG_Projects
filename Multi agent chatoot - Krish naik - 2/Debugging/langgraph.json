@@ -1,0 +1,8 @@
+{
+    "dependencies":["."],
+
+    "graphs":{
+        "tool_agent":"./debugging.py:tool_agent"
+    },
+    "env":"../.env"
+}

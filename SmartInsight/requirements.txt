@@ -1,0 +1,20 @@
+# Frontend
+streamlit
+
+# Core AI & LangChain
+langchain
+langchain_google_genai
+langchain_community
+sentence-transformers
+faiss-cpu
+
+# Utilities
+python-dotenv
+
+# Document Loaders
+pypdf
+python-docx
+openpyxl
+beautifulsoup4
+lxml
+markdown

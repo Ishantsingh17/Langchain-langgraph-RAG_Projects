@@ -1,0 +1,15 @@
+streamlit
+langchain
+langgraph
+weasyprint
+matplotlib
+lxml
+langchain-community
+langchain-core
+langchain-google-genai
+beautifulsoup4
+requests
+python-dotenv
+Jinja2
+tavily-python
+google-api-python-client

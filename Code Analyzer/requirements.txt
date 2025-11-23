@@ -1,0 +1,6 @@
+streamlit
+google-generativeai
+google
+langchain
+faiss-cpu
+sentence-transformers

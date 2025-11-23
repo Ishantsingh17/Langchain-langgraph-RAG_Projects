@@ -1,0 +1,8 @@
+streamlit
+langchain
+langgraph
+python-dotenv
+duckduckgo-search
+reportlab
+matplotlib
+Pillow
